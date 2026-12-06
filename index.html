@@ -65,9 +65,9 @@ $('replay').addEventListener('click',startIntro);document.querySelectorAll('[dat
     ['Reelly.ai','10001101010']
   ];
   const words={
-    en:{button:'Compare',title:'The Intelligence Matrix',sub:'See how the capabilities compare, side by side.',all:'All 11 platforms',choose:'Compare FRANK with',feature:'Capability',platform:'Platform',full:'Full feature',partial:'Partial / limited',none:'Marked unavailable',reference:'Source: supplied comparison matrix. Competitor capabilities have not been independently verified; availability may vary by market, plan and date.',finance:'* The original matrix labels this column “Bank”. FRANK provides wallet and commission-financing infrastructure, not banking services as a licensed bank.',scroll:'Scroll horizontally to see every capability, or select a platform for a focused comparison.',focused:'Showing all 11 capabilities for the two selected platforms.',close:'Close comparison',features:['Compare projects','CRM','Buyer lead access','Developer ratings','DLD transaction data','Proprietary AI intelligence','Live briefings','AI content creator','Radio station','App Store / Google Play','Bank / finance*']},
-    ar:{button:'المقارنة',title:'مصفوفة المقارنة الذكية',sub:'قارن إمكانات المنصات جنباً إلى جنب.',all:'جميع المنصات الـ11',choose:'قارن فرانك مع',feature:'الميزة',platform:'المنصة',full:'ميزة كاملة',partial:'جزئية / محدودة',none:'غير متاحة بحسب المرجع',reference:'المصدر: مصفوفة المقارنة المقدّمة. لم يتم التحقق بشكل مستقل من إمكانات المنافسين، وقد يختلف توفرها حسب السوق والخطة والتاريخ.',finance:'* ورد هذا العمود في المرجع باسم «البنك». يقدم فرانك المحفظة وتمويل العمولات، وليس خدمات مصرفية بصفته بنكاً مرخصاً.',scroll:'مرّر أفقياً لعرض جميع الميزات، أو اختر منصة للمقارنة المباشرة.',focused:'عرض جميع الميزات الـ11 للمنصتين المحددتين.',close:'إغلاق المقارنة',features:['مقارنة المشاريع','إدارة العملاء CRM','الوصول إلى العملاء المحتملين','تقييم المطورين','بيانات صفقات دائرة الأراضي','ذكاء اصطناعي خاص بالمنصة','إحاطات مباشرة','إنشاء المحتوى بالذكاء الاصطناعي','محطة إذاعية','App Store / Google Play','البنك / التمويل*']},
-    hi:{button:'तुलना',title:'इंटेलिजेंस मैट्रिक्स',sub:'प्लेटफ़ॉर्म की क्षमताओं की साथ-साथ तुलना करें।',all:'सभी 11 प्लेटफ़ॉर्म',choose:'FRANK की तुलना करें',feature:'क्षमता',platform:'प्लेटफ़ॉर्म',full:'पूर्ण सुविधा',partial:'आंशिक / सीमित',none:'अनुपलब्ध दर्शाया गया',reference:'स्रोत: उपलब्ध कराई गई तुलना तालिका। प्रतिस्पर्धियों की सुविधाओं का स्वतंत्र सत्यापन नहीं किया गया है; उपलब्धता बाज़ार, प्लान और समय के अनुसार बदल सकती है।',finance:'* मूल तालिका में यह कॉलम “Bank” है। FRANK वॉलेट और कमीशन फ़ाइनेंसिंग की सुविधा देता है; यह लाइसेंस प्राप्त बैंक नहीं है।',scroll:'सभी क्षमताएँ देखने के लिए क्षैतिज स्क्रॉल करें, या सीधे तुलना के लिए एक प्लेटफ़ॉर्म चुनें।',focused:'चुने गए दोनों प्लेटफ़ॉर्म की सभी 11 क्षमताएँ।',close:'तुलना बंद करें',features:['प्रोजेक्ट तुलना','CRM','खरीदार लीड तक पहुँच','डेवलपर रेटिंग','DLD लेनदेन डेटा','स्वामित्व वाली AI इंटेलिजेंस','लाइव ब्रीफ़िंग','AI कंटेंट क्रिएटर','रेडियो स्टेशन','App Store / Google Play','बैंक / फ़ाइनेंस*']}
+    en:{button:'Compare',title:'The Intelligence Matrix',sub:'See how the capabilities compare, side by side.',all:'All 11 platforms',choose:'Compare FRANK with',feature:'Capability',platform:'Platform',full:'Full feature',partial:'Partial / limited',none:'Marked unavailable',reference:'Source: supplied comparison matrix. Competitor capabilities have not been independently verified; availability may vary by market, plan and date.',finance:'* The original matrix labels this column “Bank”. FRANK provides wallet and commission-financing infrastructure, not banking services as a licensed bank.',scroll:'Swipe across the platforms, or select one for a focused comparison. Full-feature counts are from the supplied matrix.',focused:'Showing all 11 capabilities for the two selected platforms.',close:'Close comparison',features:['Compare projects','CRM','Buyer lead access','Developer ratings','DLD transaction data','Proprietary AI intelligence','Live briefings','AI content creator','Radio station','App Store / Google Play','Bank / finance*']},
+    ar:{button:'المقارنة',title:'مصفوفة المقارنة الذكية',sub:'قارن إمكانات المنصات جنباً إلى جنب.',all:'جميع المنصات الـ11',choose:'قارن فرانك مع',feature:'الميزة',platform:'المنصة',full:'ميزة كاملة',partial:'جزئية / محدودة',none:'غير متاحة بحسب المرجع',reference:'المصدر: مصفوفة المقارنة المقدّمة. لم يتم التحقق بشكل مستقل من إمكانات المنافسين، وقد يختلف توفرها حسب السوق والخطة والتاريخ.',finance:'* ورد هذا العمود في المرجع باسم «البنك». يقدم فرانك المحفظة وتمويل العمولات، وليس خدمات مصرفية بصفته بنكاً مرخصاً.',scroll:'مرّر أفقياً لعرض المنصات، أو اختر منصة للمقارنة المباشرة. أعداد الميزات الكاملة مأخوذة من المرجع المقدّم.',focused:'عرض جميع الميزات الـ11 للمنصتين المحددتين.',close:'إغلاق المقارنة',features:['مقارنة المشاريع','إدارة العملاء CRM','الوصول إلى العملاء المحتملين','تقييم المطورين','بيانات صفقات دائرة الأراضي','ذكاء اصطناعي خاص بالمنصة','إحاطات مباشرة','إنشاء المحتوى بالذكاء الاصطناعي','محطة إذاعية','App Store / Google Play','البنك / التمويل*']},
+    hi:{button:'तुलना',title:'इंटेलिजेंस मैट्रिक्स',sub:'प्लेटफ़ॉर्म की क्षमताओं की साथ-साथ तुलना करें।',all:'सभी 11 प्लेटफ़ॉर्म',choose:'FRANK की तुलना करें',feature:'क्षमता',platform:'प्लेटफ़ॉर्म',full:'पूर्ण सुविधा',partial:'आंशिक / सीमित',none:'अनुपलब्ध दर्शाया गया',reference:'स्रोत: उपलब्ध कराई गई तुलना तालिका। प्रतिस्पर्धियों की सुविधाओं का स्वतंत्र सत्यापन नहीं किया गया है; उपलब्धता बाज़ार, प्लान और समय के अनुसार बदल सकती है।',finance:'* मूल तालिका में यह कॉलम “Bank” है। FRANK वॉलेट और कमीशन फ़ाइनेंसिंग की सुविधा देता है; यह लाइसेंस प्राप्त बैंक नहीं है।',scroll:'प्लेटफ़ॉर्म देखने के लिए क्षैतिज स्क्रॉल करें, या किसी एक को चुनें। पूर्ण सुविधाओं की संख्या दी गई तालिका से ली गई है।',focused:'चुने गए दोनों प्लेटफ़ॉर्म की सभी 11 क्षमताएँ।',close:'तुलना बंद करें',features:['प्रोजेक्ट तुलना','CRM','खरीदार लीड तक पहुँच','डेवलपर रेटिंग','DLD लेनदेन डेटा','स्वामित्व वाली AI इंटेलिजेंस','लाइव ब्रीफ़िंग','AI कंटेंट क्रिएटर','रेडियो स्टेशन','App Store / Google Play','बैंक / फ़ाइनेंस*']}
   };
   if(rows.some(r=>r[1].length!==11))throw new Error('Invalid comparison matrix');
   const make=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n};
@@ -76,6 +76,65 @@ $('replay').addEventListener('click',startIntro);document.querySelectorAll('[dat
   #comparison{width:min(1500px,calc(100vw - 36px));max-height:calc(100svh - 36px);border-radius:24px;background:#0b0e20}.compare-header{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:16px 26px;background:#0b0e20f5;border-bottom:1px solid #272a3c;backdrop-filter:blur(14px)}.compare-header img{width:90px}.compare-content{padding:28px 30px 24px}.compare-kicker{font-size:11px;font-weight:650;color:var(--orange);letter-spacing:.14em;text-transform:uppercase}.compare-content h2{font-size:clamp(28px,4vw,52px);letter-spacing:-.055em;line-height:1.12;font-weight:650;margin:8px 0}.compare-sub{font-size:15px;color:var(--muted);line-height:1.5}.compare-toolbar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:24px 0 14px}.compare-select{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:12px}.compare-select select{color:var(--white);font:inherit;font-size:13px;background:#151829;border:1px solid #383c50;border-radius:9px;padding:10px 12px;max-width:245px;outline-offset:4px}.compare-select select:focus-visible{outline:2px solid var(--orange)}.compare-legend{display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:11px;color:#babdca}.compare-legend span{display:inline-flex;align-items:center;gap:6px}.status{display:inline-flex;min-width:22px;align-items:center;justify-content:center;font-size:19px;font-weight:650;line-height:1.3;color:#d6d8e2}.status.partial{color:#b7bace}.status.none{color:#62677b;font-weight:400}.frank-status{color:var(--orange)}.comparison-source{font-size:11px;line-height:1.55;color:#b1b5c6;margin:0 0 16px;padding-inline-start:12px;border-inline-start:2px solid #54596b;max-width:1000px}.matrix-wrap{overflow:auto;max-height:55svh;border:1px solid #303448;border-radius:12px;scrollbar-width:thin;scrollbar-color:#55586a #101325}.matrix-wrap:focus-visible{outline:2px solid var(--orange);outline-offset:3px}.matrix{border-collapse:separate;border-spacing:0;width:100%;min-width:1100px;table-layout:fixed;text-align:center;font-size:12px;direction:inherit}.matrix th,.matrix td{padding:12px 8px;border-bottom:1px solid #26293a;vertical-align:middle}.matrix thead th{position:sticky;top:0;z-index:2;background:#111526;color:#b9bdce;font-size:11px;line-height:1.4;font-weight:600;overflow-wrap:anywhere}.matrix th:first-child{position:sticky;inset-inline-start:0;z-index:1;background:#0f1223;width:185px;text-align:start;padding-inline:15px;font-weight:550;box-shadow:1px 0 0 #2b2e40}.matrix thead th:first-child{z-index:3;background:#111526}.matrix tr:last-child td,.matrix tr:last-child th{border-bottom:0}.matrix .frank-row td,.matrix .frank-row th{background:#201727;border-bottom-color:#694027}.matrix .frank-row th{color:var(--orange);font-weight:750}.matrix tbody tr:not(.frank-row):hover td,.matrix tbody tr:not(.frank-row):hover th{background:#15192b}.matrix td small{font-size:10px;color:#b0b4c3;display:block;margin-top:2px}.matrix.focused{min-width:0;table-layout:fixed}.matrix.focused th:first-child{width:48%;position:static;box-shadow:none}.matrix.focused .frank-col{background:#201727;color:var(--orange);font-weight:700}.matrix.focused td,.matrix.focused th{padding:12px}.compare-note{margin-top:13px;font-size:11px;line-height:1.6;color:#9297ac}.compare-foot{display:flex;gap:16px;flex-direction:column;margin-top:14px}.compare-scroll{font-size:11px;color:#a6a9b7}.compare-legend .status{font-size:15px}.compare-header .round-button{margin:0}.compare-header .round-button svg{width:16px}.compare-footer-link{color:var(--orange);font-size:12px;text-decoration:none;font-weight:650;align-self:flex-start}.compare-footer-link:hover{text-decoration:underline}
   html[lang=ar] .compare-content h2,html[lang=hi] .compare-content h2{letter-spacing:0;line-height:1.35}.matrix th[scope=row]{overflow-wrap:anywhere}
   @media(max-width:700px){.top-left{gap:5px}.top-left .control{width:30px;height:30px;display:grid;place-items:center;padding:0}.top-left .control span{display:none}.top-left .control svg{width:14px;height:14px}#comparison{width:calc(100vw - 18px);max-height:calc(100svh - 18px);border-radius:18px}.compare-header{padding:12px 17px}.compare-content{padding:19px 15px}.compare-content h2{font-size:29px}.compare-sub{font-size:13px}.compare-toolbar{gap:12px;margin-top:17px}.compare-select{width:100%;justify-content:space-between;gap:8px}.compare-select select{max-width:65%;min-width:0;font-size:12px}.compare-legend{gap:9px;font-size:10px}.matrix-wrap{max-height:52svh}.matrix{min-width:1060px}.matrix th:first-child{width:140px}.matrix.focused{font-size:11px;min-width:0}.matrix.focused th,.matrix.focused td{padding:11px 7px}.matrix.focused thead th{font-size:10px}.compare-kicker{font-size:10px}.comparison-source{font-size:10.5px}}
+
+  #comparison{width:min(1640px,calc(100vw - 28px));max-height:calc(100svh - 28px);background:#0b0d1d;border-color:#303348;box-shadow:0 26px 100px #0009}
+  .compare-header{padding:14px 28px;background:#0b0d1df5}
+  .compare-content{padding:24px 28px 20px}
+  .compare-content h2{font-size:clamp(30px,3.7vw,52px);letter-spacing:-.05em;font-weight:640;margin:7px 0}
+  .compare-sub{margin:0;color:#adb0bf}
+  .compare-toolbar{margin:20px 0 12px}
+  .comparison-source{font-size:11px;margin-bottom:14px}
+  .matrix-wrap{max-height:min(67svh,780px);border-radius:15px;border:1px solid #292d42;background:#101324}
+  .feature-matrix{min-width:1320px;table-layout:fixed;font-size:13px;border-collapse:separate;border-spacing:0}
+  .feature-matrix th,.feature-matrix td{padding:9px 8px;border-bottom:1px solid #272a3c;border-inline-end:1px solid #212437;height:47px}
+  .feature-matrix thead th{height:100px;vertical-align:middle;background:#111426;color:#eff0f4;padding:12px 9px;z-index:4;border-bottom:1px solid #393c51}
+  .feature-matrix thead th:first-child,.feature-matrix tbody th:first-child{width:222px;position:sticky;inset-inline-start:0;text-align:start;background:#101323;box-shadow:1px 0 0 #34374c;padding-inline:15px}
+  .feature-matrix thead th:first-child{z-index:7;background:#111426}
+  .feature-matrix .feature-heading strong{display:block;font-size:26px;font-weight:650;letter-spacing:-.035em;color:var(--white);margin-top:5px}
+  .column-eyebrow{color:var(--muted);text-transform:uppercase;font-size:10px;letter-spacing:.1em;font-weight:650}
+  .platform-name{display:flex;align-items:center;justify-content:center;min-height:30px;font-size:12px;line-height:1.25;font-weight:650;overflow-wrap:anywhere}
+  .matrix-wordmark{display:block;width:80px;height:30px;object-fit:contain;margin:0 auto}
+  .coverage-line{height:3px;border-radius:3px;background:#2c3044;margin:10px 3px 5px;overflow:hidden}
+  .coverage-line i{display:block;height:100%;background:#8d92a6;border-radius:3px;transition:width .35s}
+  .coverage-number{font-size:10px;color:#aeb2c2;font-variant-numeric:tabular-nums}
+  .feature-matrix .frank-col{background:#251b22;color:var(--orange);border-inline-start:1px solid #70452f;border-inline-end:1px solid #70452f}
+  .feature-matrix thead .frank-col{border-top:2px solid var(--orange);background:#302123}
+  .frank-col .coverage-line i{background:var(--orange)}
+  .frank-col .coverage-number{color:#ffd1b0}
+  .feature-matrix .feature-name{font-weight:560;line-height:1.28;color:#f3f2f5}
+  .feature-icon-placeholder{display:none}
+  .matrix-feature-icon{display:inline-flex;width:28px;height:28px;align-items:center;justify-content:center;border-radius:7px;color:#e4a27a;background:#f8792910;vertical-align:middle;margin-inline-end:9px;flex-shrink:0}
+  .matrix-feature-icon svg{width:18px;height:18px}
+  .feature-text{display:inline-block;vertical-align:middle;max-width:calc(100% - 40px)}
+  .matrix-cell{transition:background .18s}
+  .feature-matrix tbody tr:hover td,.feature-matrix tbody tr:hover th{background:#171b2f}
+  .feature-matrix tbody tr:hover .frank-col{background:#34252a}
+  .feature-matrix .status{width:26px;height:26px;border-radius:50%;font-size:19px;line-height:1.15}
+  .feature-matrix .status.full{color:#dce6df;background:#c7dfd014}
+  .feature-matrix .status.frank-status.full{color:#ff9b58;background:#ff76241b}
+  .feature-matrix .status.partial{color:#c2c5d0}
+  .feature-matrix .status.none{color:#62677e}
+  .feature-matrix tbody tr:last-child .frank-col{border-bottom:1px solid #70452f}
+  .compare-foot{gap:8px;margin-top:12px}
+  .compare-scroll{margin:0}
+  .compare-note{margin:0}
+  .feature-matrix.focused{min-width:0}
+  .feature-matrix.focused th:first-child{width:48%;position:sticky;box-shadow:none}
+  @media(min-width:701px){.feature-matrix:not(.focused) .frank-col{position:sticky;inset-inline-start:222px;z-index:2}.feature-matrix:not(.focused) thead .frank-col{z-index:6}}
+  @media(max-width:700px){
+    #comparison{width:calc(100vw - 16px);max-height:calc(100svh - 16px);border-radius:18px}
+    .compare-header{padding:12px 16px}.compare-content{padding:18px 14px}.compare-content h2{font-size:30px}
+    .matrix-wrap{max-height:56svh}.feature-matrix th,.feature-matrix td{height:48px;padding:9px 7px}
+    .feature-matrix thead th{height:84px;padding:9px 5px}
+    .feature-matrix thead th:first-child,.feature-matrix tbody th:first-child{width:152px;padding-inline:8px}
+    .feature-matrix.focused th:first-child{width:46%}
+    .matrix-feature-icon{width:22px;height:22px;margin-inline-end:5px}
+    .matrix-feature-icon svg{width:14px;height:14px}
+    .feature-text{max-width:calc(100% - 29px);font-size:11px}
+    .platform-name{font-size:11px}.matrix-wordmark{width:65px}
+    .feature-matrix.focused .coverage-line{margin-inline:6px}
+  }
+
   `;document.head.append(style);
   const trigger=make('button','control compare-trigger');trigger.type='button';trigger.id='compare-trigger';trigger.setAttribute('aria-haspopup','dialog');trigger.innerHTML='<svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="3" width="15" height="14" rx="2"/><path d="M2.5 8h15M8 3v14M12.5 8v9"/></svg><span></span>';document.querySelector('.top-left').append(trigger);
   const dialog=make('dialog');dialog.id='comparison';dialog.setAttribute('aria-labelledby','comparison-title');
@@ -84,17 +143,35 @@ $('replay').addEventListener('click',startIntro);document.querySelectorAll('[dat
   let selected='all';
   const locale=()=>words[document.documentElement.lang]||words.en;
   const status=(code,frank=false,extra='')=>{const n=make('span','status '+(code==='1'?'full':code==='p'?'partial':'none')+(frank?' frank-status':''),code==='1'?'✓':code==='p'?'◐':'—');const w=locale();n.setAttribute('role','img');n.setAttribute('aria-label',code==='1'?w.full:code==='p'?w.partial:w.none);n.title=n.getAttribute('aria-label');if(extra){const cell=make('span');cell.append(n,make('small','',extra));return cell}return n};
+  const paths=[
+    '<rect x="3" y="3" width="7" height="18" rx="1"/><rect x="14" y="8" width="7" height="13" rx="1"/><path d="M6 7h1m-1 4h1m-1 4h1m10-3h1m-1 4h1"/>',
+    '<circle cx="9" cy="7" r="3"/><path d="M3 20v-3a6 6 0 0 1 12 0v3M16 8h5m-5 4h5m-3 4h3"/>',
+    '<circle cx="12" cy="8" r="3"/><path d="M6 20v-2a6 6 0 0 1 12 0v2M4 5a3 3 0 0 0 0 6M20 5a3 3 0 0 1 0 6"/>',
+    '<path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-2.9-5.6 2.9 1.1-6.2L3 9.6l6.2-.9z"/>',
+    '<path d="M6 3h9l4 4v14H5V3h1zm8 0v5h5M8 12h8M8 16h5"/>',
+    '<path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/><circle cx="12" cy="12" r="5"/>',
+    '<circle cx="12" cy="12" r="2"/><path d="M8 8a5.7 5.7 0 0 0 0 8m8-8a5.7 5.7 0 0 1 0 8M5 5a10 10 0 0 0 0 14m14-14a10 10 0 0 1 0 14"/>',
+    '<path d="m4 20 11-11 4 4L8 24M14 8l4-4m-6 0V1m8 11h3M4 11v4m-2-2h4" transform="translate(0 -1)"/>',
+    '<rect x="8" y="3" width="8" height="12" rx="4"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8"/>',
+    '<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4M9 5h6"/>',
+    '<rect x="3" y="6" width="18" height="14" rx="3"/><path d="M3 9V5a2 2 0 0 1 2-2h12m4 8h-6a2 2 0 0 0 0 4h6"/>'
+  ];
+  const featureIcon=j=>{const e=make('span','matrix-feature-icon');e.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+paths[j]+'</svg>';return e};
   function renderMatrix(wrap,tip){
-    const w=locale(),t=make('table','matrix'+(selected==='all'?'':' focused')),head=make('thead'),body=make('tbody');
-    const row=make('tr'),th=(s,scope,cls)=>{const x=make('th',cls,s);x.scope=scope;return x};
-    if(selected==='all'){
-      row.append(th(w.platform,'col'));w.features.forEach(f=>row.append(th(f,'col')));head.append(row);
-      rows.forEach(([name,codes],i)=>{const r=make('tr',i===0?'frank-row':'');r.append(th(name,'row'));Array.from(codes).forEach((v,j)=>{const td=make('td');td.append(status(v,i===0,i===5&&j===3?'USA':''));r.append(td)});body.append(r)});tip.textContent=w.scroll;
-    }else{
-      const idx=Number(selected),other=rows[idx];row.append(th(w.feature,'col'),th('FRANK AI','col','frank-col'),th(other[0],'col'));head.append(row);
-      w.features.forEach((f,j)=>{const r=make('tr');r.append(th(f,'row'));const a=make('td','frank-col'),b=make('td');a.append(status(rows[0][1][j],true));b.append(status(other[1][j],false,idx===5&&j===3?'USA':''));r.append(a,b);body.append(r)});tip.textContent=w.focused;
+    const w=locale(),indices=selected==='all'?rows.map((_,i)=>i):[0,Number(selected)],t=make('table','matrix feature-matrix'+(selected==='all'?'':' focused')),head=make('thead'),body=make('tbody');
+    const hr=make('tr'),th=(scope,cls)=>{const x=make('th',cls);x.scope=scope;return x};
+    const first=th('col','feature-heading');first.append(make('span','column-eyebrow',w.feature),make('strong','','11'));hr.append(first);
+    for(const i of indices){const [name,codes]=rows[i],h=th('col','platform-heading'+(!i?' frank-col':''));
+      if(!i){const im=make('img','matrix-wordmark');im.src=document.getElementById('logo').src;im.alt='FRANK AI';h.append(im)}else{h.append(make('span','platform-name',name))}
+      const total=[...codes].filter(v=>v==='1').length,coverage=make('div','coverage-line');coverage.setAttribute('aria-hidden','true');const bar=make('i');bar.style.width=(total/11*100)+'%';coverage.append(bar);h.append(coverage,make('span','coverage-number',total+' / 11'));hr.append(h);
     }
+    head.append(hr);
+    w.features.forEach((f,j)=>{const r=make('tr'),h=th('row','feature-name'),name=make('span','feature-text',f);h.append(featureIcon(j),name);r.append(h);
+      for(const i of indices){const v=rows[i][1][j],td=make('td','matrix-cell'+(!i?' frank-col':''));const a=status(v,!i,i===5&&j===3?'USA':'');td.append(a);td.title=rows[i][0]+' · '+f+' — '+(v==='1'?w.full:v==='p'?w.partial:w.none);r.append(td)}
+      body.append(r);
+    });
     t.append(head,body);wrap.replaceChildren(t);wrap.scrollLeft=0;wrap.scrollTop=0;
+    tip.textContent=selected==='all'?w.scroll:w.focused;
   }
   function render(){
     const w=locale();trigger.querySelector('span').textContent=w.button;trigger.setAttribute('aria-label',w.button);trigger.title=w.button;close.setAttribute('aria-label',w.close);content.replaceChildren();
